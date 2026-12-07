@@ -1,18 +1,25 @@
 // Student supervision data
 const superviseData = [
     {
+        name: "Shuo Chen",
+        url: "#",
+        coadvised: "",
+        institution: "The University of Sydney",
+        details: "Incoming <b>Ph.D. Candidate</b> in Computer Science"
+    },
+    {
+        name: "Xiaobin Liu",
+        url: "https://xilu5047.github.io",
+        coadvised: "Prof. Josiah Poon",
+        institution: "The University of Sydney",
+        details: "Incoming <b>Ph.D. Candidate</b> in Computer Science"
+    },
+    {
         name: "Boye Niu",
         url: "#",
         coadvised: "",
         institution: "The University of Sydney",
         details: '<b>Honors Student</b> in Statistics, 2024-Present'
-    },
-    {
-        name: "Kai Lian",
-        url: "#",
-        coadvised: "",
-        institution: "The University of Sydney",
-        details: '<b>Master Student</b> in Computer Science, 2024-Present'
     },
     {
         name: "Ruojing Dong",
