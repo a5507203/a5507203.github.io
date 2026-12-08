@@ -8,7 +8,7 @@ const superviseData = [
         details: "Incoming <b>Ph.D. Candidate</b> in Computer Science"
     },
     {
-        name: "Xiaobin Liu",
+        name: "Xiaobin Lu",
         url: "https://xilu5047.github.io",
         coadvised: "Prof. Josiah Poon",
         institution: "The University of Sydney",
